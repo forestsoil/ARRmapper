@@ -60,16 +60,6 @@
     "restricted_access": true
   },
   {
-    "email": "babitachhetri531@gmail.com",
-    "name": "Babita Chhetri",
-    "district": "JPG",
-    "designation": "Climate Captain",
-    "affiliation": "TSLPL",
-    "cluster": "Banarhat",
-    "supervisor": "Ujjwal Barman",
-    "restricted_access": false
-  },
-  {
     "email": "baldeoashatslpl@gmail.com",
     "name": "Baldeo Sahu",
     "district": "JPG",
@@ -867,16 +857,6 @@
     "affiliation": "Vendor",
     "cluster": "Tufanganj",
     "supervisor": "Kartik Barman",
-    "restricted_access": false
-  },
-  {
-    "email": "sumitrachhh048@gmail.com",
-    "name": "Sumitra Chhetri",
-    "district": "JPG",
-    "designation": "Climate Captain",
-    "affiliation": "TSLPL",
-    "cluster": "Banarhat",
-    "supervisor": "Ujjwal Barman",
     "restricted_access": false
   },
   {
