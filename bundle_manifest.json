@@ -42,6 +42,7 @@
     "appDailyReport.html",
     "appDashboard.html",
     "asha_plantation.geojson",
+    "asha_plantation_lite.geojson",
     "appDocumentation.html",
     "appHotspot.html",
     "appInventory.html",
@@ -92,5 +93,5 @@
     "lib_unpkg.com_leaflet_1.9.4_dist_leaflet.css",
     "lib_unpkg.com_leaflet_1.9.4_dist_leaflet.js"
   ],
-  "zip_size": 8642394
+  "zip_size": 9344603
 }
