@@ -1168,7 +1168,7 @@
   {
     "email": "kujurmiron@gmail.com",
     "name": "Miron Kujur",
-    "district": "--",
+    "district": "APDW",
     "designation": "Plantation Field Assistant",
     "affiliation": "Vendor",
     "cluster": "Kalchini",
@@ -1318,5 +1318,16 @@
     "supervisor": "Swarup Ghosh",
     "restricted_access": true,
     "must_report": false
+  }
+{
+    "email": "debojitdas9932@gmail.com",
+    "name": "Debojit Das",
+    "district": "JPG",
+    "designation": "Intern",
+    "affiliation": "TSLPL",
+    "cluster": "Mal, Matiali, Kranti, Nagrakata",
+    "supervisor": "Satyajit Chakraborty",
+    "restricted_access": false,
+    "must_report": true
   }
 ]
