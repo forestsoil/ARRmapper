@@ -8,7 +8,10 @@
     "cluster": "Mal, Matiali, Kranti",
     "supervisor": "Goutam Dhar",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "roya79298@gmail.com",
@@ -19,7 +22,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "amit@tomorrowsfoundation.org",
@@ -30,7 +36,10 @@
     "cluster": "Project",
     "supervisor": "Swarup Ghosh",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "apuashatslpl@gmail.com",
@@ -41,7 +50,10 @@
     "cluster": "Mal, Matiali, Kranti",
     "supervisor": "Goutam Dhar",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "arolinalakra332@gmail.com",
@@ -52,7 +64,10 @@
     "cluster": "Alipurduar West",
     "supervisor": "Shanti Oraon",
     "restricted_access": false,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "ashamanjonbarman@gmail.com",
@@ -63,7 +78,10 @@
     "cluster": "Alipurduar East",
     "supervisor": "Pampi Mohanta Saha",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "baldeoashatslpl@gmail.com",
@@ -74,7 +92,10 @@
     "cluster": "Nagrakata",
     "supervisor": "Ujjwal Barman",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "bhairab@tomorrowsfoundation.org",
@@ -85,7 +106,10 @@
     "cluster": "Project",
     "supervisor": "Swarup Ghosh",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "*"
+    ]
   },
   {
     "email": "bikylakara5676@gmail.com",
@@ -96,7 +120,10 @@
     "cluster": "Nagrakata",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "bilashoraon60@gmail.com",
@@ -107,7 +134,10 @@
     "cluster": "Madarihat",
     "supervisor": "Roshni Subba",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "roybipati71@gmail.com",
@@ -118,7 +148,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "bipulmahato78@gmail.com",
@@ -129,7 +162,10 @@
     "cluster": "Kumargram",
     "supervisor": "Suvojit Bose",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "bishalkalibari@gmail.com",
@@ -140,7 +176,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "biswjitbarman29@gmail.com",
@@ -151,7 +190,10 @@
     "cluster": "Jalpaiguri",
     "supervisor": "Pampi Mohanta Saha",
     "restricted_access": false,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "bdas1525@gmail.com",
@@ -162,7 +204,10 @@
     "cluster": "Alipurduar 2, Coochbehar",
     "supervisor": "Kartik Barman",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "roybiswajit735206@gmail.com",
@@ -173,7 +218,10 @@
     "cluster": "Mal, Matiali, Kranti",
     "supervisor": "Goutam Dhar",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "roybiswajitrupali2025@gmail.com",
@@ -184,7 +232,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "chanchalbiswas7580@gmail.com",
@@ -195,7 +246,10 @@
     "cluster": "Alipurduar 2",
     "supervisor": "Suvojit Palit",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "debanandoraon270@gmail.com",
@@ -206,7 +260,10 @@
     "cluster": "Madarihat",
     "supervisor": "Roshni Subba",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "debajyotiroyashatslpl@gmail.com",
@@ -217,7 +274,10 @@
     "cluster": "Mal, Matiali, Kranti",
     "supervisor": "Goutam Dhar",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "majhidebi769@gmail.com",
@@ -228,7 +288,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "debranjan@tomorrowsfoundation.org",
@@ -239,7 +302,10 @@
     "cluster": "Jalpaiguri",
     "supervisor": "Swarup Ghosh",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "bhowmickroy537@gmail.com",
@@ -250,7 +316,10 @@
     "cluster": "Mal, Matiali, Kranti",
     "supervisor": "Goutam Dhar",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "donasen8944@gmail.com",
@@ -261,7 +330,10 @@
     "cluster": "Alipurduar 2",
     "supervisor": "Suvojit Palit",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "gaganbiswakarma14@gmail.com",
@@ -272,7 +344,10 @@
     "cluster": "Kalchini",
     "supervisor": "Sushma Tirkey",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "gayatrimajhi720@gmail.com",
@@ -283,7 +358,10 @@
     "cluster": "Nagrakata",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "goutamashatslpl@gmail.com",
@@ -294,7 +372,10 @@
     "cluster": "Mal, Matiali, Kranti",
     "supervisor": "Debranjan Banerjee",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "goutammunda1311@gmail.com",
@@ -305,7 +386,10 @@
     "cluster": "Alipurduar 1",
     "supervisor": "Shanti Oraon",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "hritikkerketta777@gmail.com",
@@ -316,7 +400,10 @@
     "cluster": "Kumargram",
     "supervisor": "Suvojit Bose",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "jayaashatslpl@gmail.com",
@@ -327,7 +414,10 @@
     "cluster": "Alipurduar 2",
     "supervisor": "Panchali Datta Biswas",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "jewelpatowary1514@gmail.com",
@@ -338,7 +428,10 @@
     "cluster": "Nagrakata",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "jtoppo632@gmail.com",
@@ -349,7 +442,10 @@
     "cluster": "Kumargram",
     "supervisor": "Suvojit Bose",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "kroy72696@gmail.com",
@@ -360,7 +456,10 @@
     "cluster": "Mal, Matiali, Kranti",
     "supervisor": "Goutam Dhar",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "kanaibiswas6295@gmail.com",
@@ -371,7 +470,10 @@
     "cluster": "Alipurduar 2",
     "supervisor": "Suvojit Palit",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "kartikashatslpl@gmail.com",
@@ -382,7 +484,10 @@
     "cluster": "Alipurduar East, Coochbehar",
     "supervisor": "Panchali Datta Biswas",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "kazi@tomorrowsfoundation.in",
@@ -393,7 +498,10 @@
     "cluster": "Alipurduar West",
     "supervisor": "Nirmalya Chatterjee",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "k46342260@gmail.com",
@@ -404,7 +512,10 @@
     "cluster": "Alipurduar 1",
     "supervisor": "Yogesh Gosai",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "kc3109194@gmail.com",
@@ -415,7 +526,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "laxmipanna44@gmail.com",
@@ -426,7 +540,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "mahadevbiswas78900@gmail.com",
@@ -437,7 +554,10 @@
     "cluster": "Alipurduar Coochbehar",
     "supervisor": "Panchali Datta Biswas",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "mr2649715@gmail.com",
@@ -448,7 +568,10 @@
     "cluster": "Alipurduar 2",
     "supervisor": "Suvojit Palit",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "methuselahbaskey777@gmail.com",
@@ -459,7 +582,10 @@
     "cluster": "Alipurduar 2",
     "supervisor": "Suvojit Palit",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "mdanisul0855@gmail.com",
@@ -470,7 +596,10 @@
     "cluster": "Mal, Matiali, Kranti",
     "supervisor": "Goutam Dhar",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "mrppkujur1112@gmail.com",
@@ -481,7 +610,10 @@
     "cluster": "Kumargram",
     "supervisor": "Suvojit Bose",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "nirajashatslps@gmail.com",
@@ -492,7 +624,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "nirmalya@tomorrowsfoundation.in",
@@ -503,7 +638,10 @@
     "cluster": "Project",
     "supervisor": "Swarup Ghosh",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "*"
+    ]
   },
   {
     "email": "ni6893946@gmail.com",
@@ -514,7 +652,10 @@
     "cluster": "Alipurduar 1",
     "supervisor": "Yogesh Gosai",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "pampao617@gmail.com",
@@ -525,7 +666,10 @@
     "cluster": "Kumargram",
     "supervisor": "Suvojit Bose",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "panchali@tomorrowsfoundation.in",
@@ -536,7 +680,10 @@
     "cluster": "Alipurduar East, Coochbehar",
     "supervisor": "Swarup Ghosh",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "prachi@tomorrowsfoundation.in",
@@ -547,7 +694,10 @@
     "cluster": "Alipurduar East, Coochbehar",
     "supervisor": "Nirmalya Chatterjee",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "pradip.banerjee@tomorrowsfoundation.in",
@@ -558,7 +708,10 @@
     "cluster": "Project",
     "supervisor": "Swarup Ghosh",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "pranishac588@gmail.com",
@@ -569,7 +722,10 @@
     "cluster": "Kumargram",
     "supervisor": "Suvojit Bose",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "kujurpriya179@gmail.com",
@@ -580,7 +736,10 @@
     "cluster": "Madarihat",
     "supervisor": "Roshni Subba",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "oraonpuja663@gmail.com",
@@ -591,7 +750,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "ps3353446@gmail.com",
@@ -602,7 +764,10 @@
     "cluster": "Kumargram",
     "supervisor": "Suvojit Bose",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "islamr20117@gmail.com",
@@ -613,7 +778,10 @@
     "cluster": "Alipurduar East, Coochbehar",
     "supervisor": "Panchali Datta Biswas",
     "restricted_access": false,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "rajeshroy7994@gmail.com",
@@ -624,7 +792,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "rajib@ashaproject.in",
@@ -635,7 +806,10 @@
     "cluster": "Project",
     "supervisor": "Swarup Ghosh",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "biswasrakhi35561@gmail.com",
@@ -646,7 +820,10 @@
     "cluster": "Alipurduar 2",
     "supervisor": "Suvojit Palit",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "ranaganguly2717@gmail.com",
@@ -657,7 +834,10 @@
     "cluster": "Kumargram",
     "supervisor": "Suvojit Bose",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sikharanjan1983@gmail.com",
@@ -668,7 +848,10 @@
     "cluster": "Alipurduar East, Coochbehar",
     "supervisor": "Panchali Datta Biswas",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "minjreshonaminj@gmail.com",
@@ -679,7 +862,10 @@
     "cluster": "Kumargram",
     "supervisor": "Suvojit Bose",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "roshniashatslpl@gmail.com",
@@ -690,7 +876,10 @@
     "cluster": "Madarihat",
     "supervisor": "Shanti Oraon",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sabnur114@gmail.com",
@@ -701,7 +890,10 @@
     "cluster": "Mal, Matiali, Kranti",
     "supervisor": "Goutam Dhar",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sadhurammandal37@gmail.com",
@@ -712,7 +904,10 @@
     "cluster": "Alipurduar West",
     "supervisor": "Shanti Oraon",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "hussainsahid8319@gmail.com",
@@ -723,7 +918,10 @@
     "cluster": "Nagrakata",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sakhioraon50@gmail.com",
@@ -734,7 +932,10 @@
     "cluster": "Alipurduar West",
     "supervisor": "Shanti Oraon",
     "restricted_access": false,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "salimali80161@gmail.com",
@@ -745,7 +946,10 @@
     "cluster": "Nagrakata",
     "supervisor": "Ujjwal Barman",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "samanibarman7@gmail.com",
@@ -756,7 +960,10 @@
     "cluster": "Coochbehar",
     "supervisor": "Kartik Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sm2592108@gmail.com",
@@ -767,7 +974,10 @@
     "cluster": "Alipurduar 1",
     "supervisor": "Yogesh Gosai",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sanjayray7364063408@gmail.com",
@@ -778,7 +988,10 @@
     "cluster": "Alipurduar 1",
     "supervisor": "Yogesh Gosai",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "rabhaglory03@gmail.com",
@@ -789,7 +1002,10 @@
     "cluster": "Madarihat",
     "supervisor": "Roshni Subba",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sarbanandaashatslpl@gmail.com",
@@ -800,7 +1016,10 @@
     "cluster": "Coochbehar",
     "supervisor": "Shanti Oraon",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "bmksatyajit5233@gmail.com",
@@ -811,7 +1030,10 @@
     "cluster": "Kumargram",
     "supervisor": "Suvojit Bose",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "satyajitchakraborty@tomorrowsfoundation.in",
@@ -822,7 +1044,10 @@
     "cluster": "Project",
     "supervisor": "Nirmalya Chatterjee",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "*"
+    ]
   },
   {
     "email": "shanti@tomorrowsfoundation.in",
@@ -833,7 +1058,10 @@
     "cluster": "Alipurduar West, Coochbehar",
     "supervisor": "Swarup Ghosh",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "bhagatshyam775@gmail.com",
@@ -844,7 +1072,10 @@
     "cluster": "Alipurduar 1",
     "supervisor": "Yogesh Gosai",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sritir08@gmail.com",
@@ -855,7 +1086,10 @@
     "cluster": "Alipurduar 1",
     "supervisor": "Yogesh Gosai",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "subbadeo6@gmail.com",
@@ -866,7 +1100,10 @@
     "cluster": "Kumargram",
     "supervisor": "Suvojit Bose",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "ravasubhash3@gmail.com",
@@ -877,7 +1114,10 @@
     "cluster": "Alipurduar 1",
     "supervisor": "Yogesh Gosai",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "s66559102@gmail.com",
@@ -888,7 +1128,10 @@
     "cluster": "Coochbehar",
     "supervisor": "Sarbananda Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sujan161997@gmail.com",
@@ -899,7 +1142,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sujitatoppo612@gmail.com",
@@ -910,7 +1156,10 @@
     "cluster": "Kalchini",
     "supervisor": "Sushma Tirkey",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sukraoraon910905@gmail.com",
@@ -921,7 +1170,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "vidosuman6@gmail.com",
@@ -932,7 +1184,10 @@
     "cluster": "Nagrakata",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sumansutradhar1666@gmail.com",
@@ -943,7 +1198,10 @@
     "cluster": "Tufanganj",
     "supervisor": "Kartik Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sushmatirkey602@gmail.com",
@@ -954,7 +1212,10 @@
     "cluster": "Kalchini",
     "supervisor": "Shanti Oraon",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sboseashatslpl@gmail.com",
@@ -965,7 +1226,10 @@
     "cluster": "Kumargram",
     "supervisor": "Panchali Datta Biswas",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "suvoashatslpl@gmail.com",
@@ -976,7 +1240,10 @@
     "cluster": "Alipurduar 2",
     "supervisor": "Panchali Datta Biswas",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "swarup@tomorrowsfoundation.in",
@@ -987,7 +1254,10 @@
     "cluster": "Project",
     "supervisor": "Swarup Ghosh",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "*"
+    ]
   },
   {
     "email": "tanumunda211@gmail.com",
@@ -998,7 +1268,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "tapanroy123ltp@gmail.com",
@@ -1009,7 +1282,10 @@
     "cluster": "Coochbehar",
     "supervisor": "Sarbananda Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "ujjwalashatslpl@gmail.com",
@@ -1020,7 +1296,10 @@
     "cluster": "Nagrakata, Banarhat",
     "supervisor": "Debranjan Banerjee",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "umaoroan@gmail.com",
@@ -1031,7 +1310,10 @@
     "cluster": "Madarihat",
     "supervisor": "Roshni Subba",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "urmilabarman319@gmail.com",
@@ -1042,7 +1324,10 @@
     "cluster": "Alipurduar 1",
     "supervisor": "Kartik Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "vaswati@tomorrowsfoundation.in",
@@ -1053,7 +1338,10 @@
     "cluster": "Project",
     "supervisor": "Swarup Ghosh",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "yogeshgosai495@gmail.com",
@@ -1064,7 +1352,10 @@
     "cluster": "Alipurduar 1",
     "supervisor": "Shanti Oraon",
     "restricted_access": true,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "anupamkujur143@gmail.com",
@@ -1075,7 +1366,10 @@
     "cluster": "Alipurduar East",
     "supervisor": "Suvojit Palit",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "kartiksahu05056@gmail.com",
@@ -1086,7 +1380,10 @@
     "cluster": "Nagrakata",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "riju09738@gmail.com",
@@ -1097,7 +1394,10 @@
     "cluster": "Alipurduar East",
     "supervisor": "Suvojit Palit",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "wilsontoppo123@gmail.com",
@@ -1108,7 +1408,10 @@
     "cluster": "Alipurduar 2",
     "supervisor": "Suvojit Palit",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "nayansarkar325@gmail.com",
@@ -1119,7 +1422,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "garialtari016@gmail.com",
@@ -1130,7 +1436,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "bikkyyonzon@gmail.com",
@@ -1141,7 +1450,10 @@
     "cluster": "Mal, Matiali, Kranti",
     "supervisor": "Goutam Dhar",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "kiranlohar1334@gmail.com",
@@ -1152,7 +1464,10 @@
     "cluster": "Madarihat",
     "supervisor": "Roshni Subba",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "ashoktirkey1209@gmail.com",
@@ -1163,18 +1478,24 @@
     "cluster": "Madarihat",
     "supervisor": "Roshni Subba",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "kujurmiron@gmail.com",
     "name": "Miron Kujur",
-    "district": "APDW",
+    "district": "--",
     "designation": "Plantation Field Assistant",
     "affiliation": "Vendor",
     "cluster": "Kalchini",
     "supervisor": "Yogesh Gosai",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "gopalgowala751@gmail.com",
@@ -1185,7 +1506,10 @@
     "cluster": "Kalchini",
     "supervisor": "Yogesh Gosai",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "kujurrohan0@gmail.com",
@@ -1196,7 +1520,10 @@
     "cluster": "Kalchini",
     "supervisor": "Sushma Tirkey",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "diprajmangar639@gmail.com",
@@ -1207,7 +1534,10 @@
     "cluster": "Madarihat",
     "supervisor": "Roshni Subba",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "mistermiya901@gmail.com",
@@ -1218,7 +1548,10 @@
     "cluster": "Coochbehar",
     "supervisor": "Sarbananda Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "sushantabarman71683@gmail.com",
@@ -1229,7 +1562,10 @@
     "cluster": "Coochbehar",
     "supervisor": "Sarbananda Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "koilashbarman610@gmail.com",
@@ -1240,7 +1576,10 @@
     "cluster": "Coochbehar",
     "supervisor": "Sarbananda Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "mintunamadas60@gmail.com",
@@ -1251,7 +1590,10 @@
     "cluster": "Coochbehar",
     "supervisor": "Sarbananda Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "bhagatsumit210@gmail.com",
@@ -1262,7 +1604,10 @@
     "cluster": "Banarhat",
     "supervisor": "Ujjwal Barman",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "badal@tomorrowsfoundation.in",
@@ -1273,7 +1618,10 @@
     "cluster": "Project",
     "supervisor": "Satyajit Chakraborty",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "pampi@tomorrowsfoundation.in",
@@ -1284,7 +1632,10 @@
     "cluster": "Project",
     "supervisor": "Swarup Ghosh",
     "restricted_access": false,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "akhilibegum432@gmail.com",
@@ -1295,7 +1646,10 @@
     "cluster": "Matiali",
     "supervisor": "Goutam Dhar",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "poulomi@tomorrowsfoundation.in",
@@ -1306,7 +1660,10 @@
     "cluster": "Project",
     "supervisor": "Satyajit Chakraborty",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "promita@tomorrowsfoundation.in",
@@ -1317,7 +1674,10 @@
     "cluster": "Project",
     "supervisor": "Swarup Ghosh",
     "restricted_access": true,
-    "must_report": false
+    "must_report": false,
+    "projects": [
+      "asha"
+    ]
   },
   {
     "email": "debojitdas9932@gmail.com",
@@ -1328,6 +1688,51 @@
     "cluster": "Mal, Matiali, Kranti, Nagrakata",
     "supervisor": "Satyajit Chakraborty",
     "restricted_access": false,
-    "must_report": true
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
+  },
+  {
+    "email": "reedipsonowal@gmail.com",
+    "name": "--",
+    "district": "--",
+    "designation": "Project Staff",
+    "affiliation": "--",
+    "cluster": "Project",
+    "supervisor": "--",
+    "restricted_access": true,
+    "must_report": true,
+    "projects": [
+      "arun"
+    ]
+  },
+  {
+    "email": "winlysawin9@gmail.com",
+    "name": "--",
+    "district": "--",
+    "designation": "Project Staff",
+    "affiliation": "--",
+    "cluster": "Project",
+    "supervisor": "--",
+    "restricted_access": true,
+    "must_report": true,
+    "projects": [
+      "arun"
+    ]
+  },
+  {
+    "email": "gautam@tomorrowsfoundation.in",
+    "name": "--",
+    "district": "--",
+    "designation": "Project Staff",
+    "affiliation": "--",
+    "cluster": "Project",
+    "supervisor": "--",
+    "restricted_access": true,
+    "must_report": true,
+    "projects": [
+      "arun"
+    ]
   }
 ]
