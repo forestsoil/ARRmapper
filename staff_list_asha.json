@@ -1582,6 +1582,20 @@
     ]
   },
   {
+    "email": "roypobitra68@gmail.com",
+    "name": "Pabitra Roy",
+    "district": "JPG",
+    "designation": "Plantation Field Assistant",
+    "affiliation": "Vendor",
+    "cluster": "Mal, Matiali, Kranti",
+    "supervisor": "Goutam Dhar",
+    "restricted_access": false,
+    "must_report": true,
+    "projects": [
+      "asha"
+    ]
+  },
+  {
     "email": "mintunamadas60@gmail.com",
     "name": "Mintu Namadas",
     "district": "APDW",
