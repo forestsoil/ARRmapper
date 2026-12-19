@@ -14,7 +14,7 @@
 //      network-first shell with timeout, appARRMapper.html name fix,
 //      bundle miss on navigation → index reinstall (no 404).
 
-const CACHE_NAME = 'arrm-shell-6d1c6c9';
+const CACHE_NAME = 'arrm-shell-ea04925';
 
 const SHELL_URLS = [
   '/ARRmapper/index.html',
