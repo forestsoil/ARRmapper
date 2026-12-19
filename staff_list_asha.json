@@ -640,7 +640,7 @@
     "restricted_access": true,
     "must_report": false,
     "projects": [
-      "*"
+      "asha"
     ]
   },
   {
