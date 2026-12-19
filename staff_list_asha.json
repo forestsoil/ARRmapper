@@ -630,13 +630,13 @@
     ]
   },
   {
-    "email": "nirmalya@tomorrowsfoundation.in",
-    "name": "Nirmalya Chatterjee",
-    "district": "HO",
-    "designation": "Carbon Science Lead",
-    "affiliation": "TSLPL",
-    "cluster": "Project",
-    "supervisor": "Swarup Ghosh",
+    "email": "forestsoil.dev@gmail.com",
+    "name": "Forest Soil Developer",
+    "district": "",
+    "designation": "",
+    "affiliation": "",
+    "cluster": "Dveloper",
+    "supervisor": "",
     "restricted_access": true,
     "must_report": false,
     "projects": [
