@@ -496,7 +496,7 @@
     "designation": "Soil Expert",
     "affiliation": "TSLPL",
     "cluster": "Alipurduar West",
-    "supervisor": "Nirmalya Chatterjee",
+    "supervisor": "Satyajit Chakraborty",
     "restricted_access": true,
     "must_report": false,
     "projects": [
@@ -632,11 +632,11 @@
   {
     "email": "forestsoil.dev@gmail.com",
     "name": "Forest Soil Developer",
-    "district": "",
-    "designation": "",
-    "affiliation": "",
-    "cluster": "Dveloper",
-    "supervisor": "",
+    "district": "None",
+    "designation": "None",
+    "affiliation": "None",
+    "cluster": "None",
+    "supervisor": "Satyajit Chakraborty",
     "restricted_access": true,
     "must_report": false,
     "projects": [
@@ -692,7 +692,7 @@
     "designation": "Forestry Expert",
     "affiliation": "TSLPL",
     "cluster": "Alipurduar East, Coochbehar",
-    "supervisor": "Nirmalya Chatterjee",
+    "supervisor": "Satyajit Chakraborty",
     "restricted_access": true,
     "must_report": false,
     "projects": [
@@ -1042,7 +1042,7 @@
     "designation": "GIS Lead",
     "affiliation": "TSLPL",
     "cluster": "Project",
-    "supervisor": "Nirmalya Chatterjee",
+    "supervisor": "Satyajit Chakraborty",
     "restricted_access": true,
     "must_report": false,
     "projects": [
