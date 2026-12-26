@@ -6,6 +6,7 @@
     "appCCBSDG.html",
     "ccb_survey_schema_v1.json",
     "ccb_species_v1.json",
+    "globunt_india.json",
     "appInvasives.html",
     "invasiveImages/ageratina_adenophora.jpg",
     "invasiveImages/ageratum_conyzoides.jpg",
@@ -93,5 +94,5 @@
     "lib_unpkg.com_leaflet_1.9.4_dist_leaflet.css",
     "lib_unpkg.com_leaflet_1.9.4_dist_leaflet.js"
   ],
-  "zip_size": 9347278
+  "zip_size": 9704462
 }

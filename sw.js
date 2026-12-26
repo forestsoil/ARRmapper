@@ -1,4 +1,5 @@
-// ARR Project Suite — Service Worker v18
+// ARR Project Suite — Service Worker v19
+// v19: globunt_india.json served from bundle (appNativeSpecies v9).
 // v18: nativeImages/ (planted-species photos) served from the bundle like invasiveImages/ (was falling through to network → 404).
 // v17: lib_* files (vendored CDN libraries: Leaflet, Chart.js, Turf, proj4, SheetJS ...) served from the
 //      bundle (OPFS/IDB) so maps/charts/xlsx work offline; mimeType() knows .js/.svg/.woff2.
@@ -14,7 +15,7 @@
 //      network-first shell with timeout, appARRMapper.html name fix,
 //      bundle miss on navigation → index reinstall (no 404).
 
-const CACHE_NAME = 'arrm-shell-cc4f9df';
+const CACHE_NAME = 'arrm-shell-v13';
 
 const SHELL_URLS = [
   '/ARRmapper/index.html',
@@ -65,6 +66,7 @@ const OPFS_ASSETS = [
   'survey_schema_v11.json',
   'ccb_survey_schema_v1.json',
   'ccb_species_v1.json',
+  'globunt_india.json',
 ];
 
 const ALL_OPFS = [...OPFS_APPLETS, ...OPFS_ASSETS];
